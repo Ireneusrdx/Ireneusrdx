@@ -1,214 +1,184 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Ireneus%20Lifard%20Rodrigues&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Java%20Backend%20Developer%20%7C%20IBM%20Certified%20%7C%20Cloud%20Enthusiast&descAlignY=58&descSize=18" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=950&color=6DB33F&center=true&vCenter=true&width=940&lines=Java+Backend+Developer;Spring+Boot+%7C+Cloud+Native+%7C+Microservices;Building+Scalable+Systems+With+Clean+Code" alt="Typing intro" />
-</p>
+![Header Banner](https://capsule-render.vercel.app/api?type=waving&color=2563eb&height=220&section=header&text=Ireneus%20Rodrigues&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20React%20%7C%20TypeScript%20%7C%20Node.js&descAlignY=58&descAlign=50)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ireneus-lifard-rodrigues">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:irodrix2212@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Mail%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/Ireneusrdx">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Ireneusrdx&style=for-the-badge&color=6DB33F&label=PROFILE+VIEWS" />
-</p>
+![Typing Animation](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Final-year+CSE+student%2C+Bengaluru;Building+deployed+full-stack+apps;React+%2B+TypeScript+%2B+Node.js+%2B+Python;Live+links+first%2C+demos+second)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,react,python,docker,kubernetes,aws,mysql,postgres,mongodb,redis,git,github,githubactions&perline=15" alt="Tech logos" />
-</p>
+**Final-year Computer Science student in Bengaluru, graduating June 2027.**
+**I build and deploy full-stack apps. Live links first, demos second.**
 
-<br/>
+[![Email](https://img.shields.io/badge/Email-irodrix2212@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:irodrix2212@gmail.com)
+[![Consistency Guard Live](https://img.shields.io/badge/Consistency_Guard-Live-2563EB?style=flat-square)](https://consistency-guard.onrender.com)
+[![Auto Review Hub Live](https://img.shields.io/badge/Auto_Review_Hub-Live-059669?style=flat-square)](https://auto-review-hub.onrender.com)
+[![Location](https://img.shields.io/badge/Bengaluru-India-0F172A?style=flat-square)](https://github.com/Ireneusrdx)
 
-## 👋 About Me
+![Profile Views](https://komarev.com/ghpvc/?username=Ireneusrdx&color=2563eb&style=flat-square)
 
-```java
-public class IreneusLifard {
+</div>
 
-    String name        = "Ireneus Lifard Rodrigues";
-    String role        = "Java Backend Developer";
-    String location    = "Bengaluru, India";
-    String email       = "irodrix2212@gmail.com";
+---
 
-    String[] currentlyLearning = {
-        "Spring Boot Microservices",
-        "Cloud Native Architecture",
-        "Docker & Kubernetes"
-    };
+```text
+$ whoami
+> Ireneus Rodrigues, CSE student, Bengaluru
 
-    String[] askMeAbout = {
-        "Java", "Spring Boot", "REST APIs",
-        "React", "Node.js", "IBM Cloud"
-    };
+$ what_i_do
+> frontend:  React, TypeScript, HTML, CSS
+> backend:   Node.js, Express, Django, Flask, Python, Java
+> data:      PostgreSQL, MongoDB, MySQL, Redis, Prisma
+> shipping:  Docker, Docker Compose, Render, GitHub Actions
 
-    String funFact = "I build things that scale ☕";
-}
+$ what_i_value
+> deployed code over screenshots
+> real data over placeholder metrics
+> code I can explain in a technical round
 ```
 
 ---
 
-## 🛠️ Tech Stack
+## Tech stack
 
-### ☕ Backend
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+<div align="center">
 
-### 🎨 Frontend
+![Tech Icons](https://skillicons.dev/icons?i=java,python,typescript,javascript,react,nodejs,express,django,flask,postgresql,mongodb,mysql,redis,docker,git,github,html,css&theme=dark&perline=9)
+
+</div>
+
+| Area | Tools |
+|---|---|
+| **Languages** | Java, Python, TypeScript, JavaScript, C++, Kotlin |
+| **Frontend** | React, TypeScript, HTML, CSS |
+| **Backend** | Node.js, Express, Django, Flask |
+| **Data** | PostgreSQL, MongoDB, MySQL, Redis, Prisma |
+| **Cloud and DevOps** | Docker, Docker Compose, Render, GitHub Actions, managed databases, health checks, secret management |
+
+---
+
+## GitHub analytics
+
+<div align="center">
+
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ireneusrdx&theme=tokyonight)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ireneusrdx&theme=tokyonight)
+![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ireneusrdx&theme=tokyonight)
+![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ireneusrdx&theme=tokyonight)
+![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ireneusrdx&theme=tokyonight)
+
+![Contribution Graph](https://ghchart.rshah.org/Ireneusrdx)
+
+</div>
+
+These cards pull live data from your GitHub account, so they update on their own as you commit and ship. The previous stats, streak, activity graph, trophy and pin-card services were tested and removed because they returned 503, 402 or timeouts, which is why they showed as broken images.
+
+---
+
+## Featured builds
+
+<div align="center">
+
+[![Consistency Guard Stars](https://img.shields.io/github/stars/Ireneusrdx/consistency-guard-fix?style=flat-square)](https://github.com/Ireneusrdx/consistency-guard-fix)
+[![Auto Review Hub Stars](https://img.shields.io/github/stars/Ireneusrdx/Auto_Review_Hub?style=flat-square)](https://github.com/Ireneusrdx/Auto_Review_Hub)
+[![PulseCheck Stars](https://img.shields.io/github/stars/Ireneusrdx/pulsecheck?style=flat-square)](https://github.com/Ireneusrdx/pulsecheck)
+
+</div>
+
+### 1. Consistency Guard
+
+A full-stack platform that evaluates LLM response consistency across providers, with deterministic scoring, run-by-run cost in INR, model comparison, history and settings.
+
+| | |
+|---|---|
+| **Live** | https://consistency-guard.onrender.com |
+| **Code** | https://github.com/Ireneusrdx/consistency-guard-fix |
+| **Stack** | React 19, TypeScript, Node.js, Express, Prisma, PostgreSQL, Docker, Render |
+
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-### ⚙️ DevOps & Cloud
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![IBM Cloud](https://img.shields.io/badge/IBM_Cloud-1261FE?style=flat-square&logo=ibm&logoColor=white)
 
-### 🔧 Tools
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+**What makes it real:** deterministic scoring only, no LLM grading its own output. Per-run cost is calculated from live provider pricing and shown in INR.
 
-### 🧪 Testing
-![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-DA362A?style=flat-square&logo=java&logoColor=white)
+---
 
-### 🤖 AI & Data
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+### 2. Auto Review Hub
+
+A three-service dealership review platform: Django serving React, an Express and MongoDB service, and a Flask service for VADER sentiment analysis.
+
+| | |
+|---|---|
+| **Live** | https://auto-review-hub.onrender.com |
+| **Code** | https://github.com/Ireneusrdx/Auto_Review_Hub |
+| **Stack** | Django, React, Express, MongoDB, Flask, VADER |
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
----
-
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏦 <a href="https://github.com/Ireneusrdx/forage-midas">forage-midas</a></h3>
-      <p>JPMC Advanced Software Engineering Forage program project. Financial transaction processing engine built with Java & Spring Boot.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-        <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛒 <a href="https://github.com/Ireneusrdx/e-plantshopping">e-plantshopping</a></h3>
-      <p>Full-featured e-commerce shopping cart app built with React + Redux Toolkit. Deployed via GitHub Actions CI/CD to GitHub Pages.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white" />
-        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/Ireneusrdx/expressBookReviews">expressBookReviews</a></h3>
-      <p>RESTful book review API with JWT-based stateless authentication, session management, and async request handling with Promises & Axios.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/Ireneusrdx/oaqjp-final-project-emb-ai">oaqjp-final-project</a></h3>
-      <p>Embedded AI sentiment analysis application. Integrates Watson NLP models into a Flask web interface — IBM AI capstone project.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-        <img src="https://img.shields.io/badge/IBM_Watson-1261FE?style=flat-square&logo=ibm&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-</table>
+**What makes it real:** IBM Full Stack Application Development Capstone, built as three deployed services that work together, not a single-page demo.
 
 ---
 
-## 📊 Developer Dashboard
+### 3. PulseCheck
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1700&color=58A6FF&center=true&vCenter=true&width=620&height=26&lines=Live+Dashboard+%7C+Auto-Updated+GitHub+Metrics;Simple+Clean+GitHub+Style" alt="Dashboard status animation" />
-</p>
+An API uptime and latency monitoring service, built to track service health, response time and incidents over time.
 
-<p align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ireneusrdx&theme=github_dark" />
-</p>
+| | |
+|---|---|
+| **Code** | https://github.com/Ireneusrdx/pulsecheck |
+| **Stack** | TypeScript, Express, PostgreSQL, Redis, React, Jest, Docker |
 
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ireneusrdx&theme=github_dark" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ireneusrdx&theme=github_dark&utcOffset=5.5" />
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ireneusrdx&theme=github_dark" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ireneusrdx&theme=github_dark" />
-</p>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 
 ---
 
-## 🏅 Certifications & Courses
+## Currently
 
-| Certificate | Provider | Year |
-|---|---|---|
-| 🎓 Developing Front-End Apps with React | IBM / Coursera | 2024 |
-| 🎓 Developing Back-End Apps with Node.js & Express | IBM / Coursera | 2024 |
-| 🎓 Introduction to Git and GitHub | IBM Developer Skills Network | 2024 |
-| 🎓 AI-Based Sentiment Analysis (Embedded AI) | IBM / Coursera | 2024 |
-| 🎓 JP Morgan Advanced Software Engineering | Forage | 2024 |
+- Building and improving Consistency Guard, with a focus on scoring accuracy and production reliability
+- Applying for Software Engineer Intern roles for January 2027 onward
+- Strengthening fundamentals from the ground up: Java, Python, data structures, SQL and full-stack building by typing real code
 
 ---
 
-## 🌱 Currently Learning
+## Certifications
 
-```
-🔸 Spring Boot Microservices Architecture
-🔸 Docker & Kubernetes for Java Applications
-🔸 System Design & Distributed Systems
-🔸 AWS Solutions Architect concepts
-```
+- **IBM Full Stack Software Developer** - Coursera - [Credential](https://coursera.org/share/7dc7bda17047442ca375eb067e1a7593)
+- **JPMorgan Chase Software Engineering Simulation** - Forage - [Credential](https://www.theforage.com/completion-certificates/Sj7temL583QAYpHXD/E6McHJDKsQYh79moz_Sj7temL583QAYpHXD_PXaaxnqhFbg6m6zr9_1744105211710_completion_certificate.pdf)
+- **Mozilla JavaScript Foundations** - LinkedIn Learning
+- **Programming Combo Skill Program** - Python Data Stack, C++ OOP, Kotlin Android, React Full-Stack
 
 ---
 
-## 📬 Get In Touch
+## How I work
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ireneus-lifard-rodrigues">
-    <img src="https://img.shields.io/badge/Lets_Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:irodrix2212@gmail.com">
-    <img src="https://img.shields.io/badge/Send_Me_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+1. Ship it live, then talk about it.
+2. Keep claims tied to code I can show and explain.
+3. Prefer clear, concrete copy over vague product language.
+4. Fix the production bug before adding the next feature.
 
-<br/>
+---
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
+<!-- OPTIONAL: Contribution snake animation.
+     This image only appears after you add a snake workflow to the
+     Ireneusrdx profile repo and it runs once. Until then, keep this
+     section commented out so the profile never shows a broken image.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
-</p>
+## Contribution snake
+
+![Snake](https://raw.githubusercontent.com/Ireneusrdx/Ireneusrdx/output/github-contribution-grid-snake.svg)
+-->
+
+<div align="center">
+
+![Footer Banner](https://capsule-render.vercel.app/api?type=waving&color=2563eb&height=120&section=footer)
+
+**Open to Software Engineer Intern roles. If a project here interests you, open it, run it, and break it. That is the point.**
+
+Email: irodrix2212@gmail.com
+
+</div>

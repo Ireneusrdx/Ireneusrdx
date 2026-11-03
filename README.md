@@ -1,11 +1,19 @@
 <div align="center">
 
-![Header Banner](https://capsule-render.vercel.app/api?type=waving&color=2563eb&height=220&section=header&text=Ireneus%20Rodrigues&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20React%20%7C%20TypeScript%20%7C%20Node.js&descAlignY=58&descAlign=50)
+![Header Banner](https://capsule-render.vercel.app/api?type=waving&color=2563eb&height=220&section=header&text=Ireneus%20Rodrigues&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Python%2C%20Django%2C%20Flask&descAlignY=58&descAlign=50)
 
-![Typing Animation](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Final-year+CSE+student%2C+Bengaluru;Building+deployed+full-stack+apps;React+%2B+TypeScript+%2B+Node.js+%2B+Python;Live+links+first%2C+demos+second)
+![Typing Animation](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Final-year+CSE+student%2C+Bengaluru;Python+%7C+Django+%7C+Flask+%7C+Pandas+%7C+NumPy;Building+deployed+full-stack+apps;Live+links+first%2C+demos+second)
 
 **Final-year Computer Science student in Bengaluru, graduating June 2027.**
 **I build and deploy full-stack apps. Live links first, demos second.**
+
+**Python:** Django, Flask, Pandas, NumPy, Matplotlib, Seaborn, OOP
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
 [![Email](https://img.shields.io/badge/Email-irodrix2212@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:irodrix2212@gmail.com)
 [![Consistency Guard Live](https://img.shields.io/badge/Consistency_Guard-Live-2563EB?style=flat-square)](https://consistency-guard.onrender.com)
